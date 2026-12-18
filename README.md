@@ -1,31 +1,31 @@
 <div align="center">
 
-# أهلًا، أنا يوسف محمد 👋
+# Hi, I'm Youssef Mohamed 👋
 
-### طالب تمريض 🎓 | صانع محتوى 🎬 | مهتم بوكلاء الذكاء الاصطناعي 🤖
+### Nursing Student 🎓 | Content Creator 🎬 | AI Agents Enthusiast 🤖
 
-من أسيوط، مصر 🇪🇬
+From Assiut, Egypt 🇪🇬
 
 </div>
 
 ---
 
-## عني
+## About Me
 
-أدرس التمريض في جامعة أسيوط، وأبني في نفس الوقت مهاراتي في الذكاء الاصطناعي وصناعة المحتوى الرقمي. هدفي أبني أدوات ومنتجات ذكاء اصطناعي عملية تخدم الناس، وأشارك رحلتي خطوة بخطوة.
+I study nursing at Assiut University while building my skills in artificial intelligence and digital content creation. My goal is to build practical AI tools and products that serve people, and to share my journey step by step.
 
-## اهتماماتي
+## Interests
 
-- 🤖 **وكلاء الذكاء الاصطناعي** — بناء مساعدين أذكياء ينجزون مهام حقيقية
-- 🎬 **صناعة المحتوى بالكود** — فيديوهات شرح وأنيميشن مولدة برمجيًا
-- 🎓 **التعلم المستمر** — ذكاء اصطناعي، تسويق رقمي، ومهارات جديدة كل يوم
+- 🤖 **AI Agents** — building smart assistants that get real work done
+- 🎬 **Code-Driven Content** — explainer videos and animation generated programmatically
+- 🎓 **Continuous Learning** — AI, digital marketing, and new skills every day
 
-## أتعلم حاليًا
+## Currently Learning
 
-- أساسيات الذكاء الاصطناعي وتطبيقاته العملية
-- التسويق الرقمي من Google
-- إنتاج الفيديو والأنيميشن بالبرمجة
+- AI fundamentals and practical applications
+- Digital marketing with Google
+- Video production and animation through code
 
-## مشاريع قادمة
+## Coming Soon
 
-قريبًا هنشر هنا مشاريعي وأدواتي. تابعني عشان تشوف الجديد ⭐
+My projects and tools will be published here soon. Follow me to see what's next ⭐
